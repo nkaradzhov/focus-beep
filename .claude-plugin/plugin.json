@@ -1,0 +1,12 @@
+{
+  "name": "focus-beep",
+  "displayName": "Focus Beep",
+  "version": "1.0.0",
+  "description": "Play a sound when Claude Code finishes a turn or needs you — but only when your terminal is NOT the focused app (macOS). Zero permission prompts, terminal-agnostic.",
+  "author": {
+    "name": "Nikolay Karadzhov"
+  },
+  "homepage": "https://github.com/nkaradzhov/focus-beep",
+  "keywords": ["notification", "sound", "hooks", "macos", "focus"],
+  "hooks": "./hooks/hooks.json"
+}

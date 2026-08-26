@@ -1,0 +1,13 @@
+{
+  "name": "focus-beep",
+  "owner": {
+    "name": "Nikolay Karadzhov"
+  },
+  "plugins": [
+    {
+      "name": "focus-beep",
+      "source": "./",
+      "description": "macOS: sound on Stop/Notification only when your terminal is unfocused."
+    }
+  ]
+}

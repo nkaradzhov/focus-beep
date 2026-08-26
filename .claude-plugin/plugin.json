@@ -7,6 +7,5 @@
     "name": "Nikolay Karadzhov"
   },
   "homepage": "https://github.com/nkaradzhov/focus-beep",
-  "keywords": ["notification", "sound", "hooks", "macos", "focus"],
-  "hooks": "./hooks/hooks.json"
+  "keywords": ["notification", "sound", "hooks", "macos", "focus"]
 }
